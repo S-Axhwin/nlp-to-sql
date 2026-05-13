@@ -1,0 +1,7 @@
+# Training artifacts — don't commit
+training/outputs/best_model/
+training/outputs/training_log.json
+training/outputs/eval_results.json
+training/outputs/training_curves.png
+training/checkpoints/
+*.jsonl

@@ -1,0 +1,15 @@
+🖥️  Device: cpu
+📦 Loading tokenizer and model: t5-small
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/131 [00:00<?, ?it/s]Loading weights: 100%|██████████| 131/131 [00:00<00:00, 3042.25it/s]
+🔢 Model parameters: 60,506,624
+📊 Loading Spider dataset...
+   Train batches: 125
+   Val batches  : 32
+
+🚀 Starting training for 5 epochs...
+   Total steps : 625
+   Warmup steps: 62
+
+  Epoch 1 | Step 25/125 | Loss: 4.7470
+  Epoch 1 | Step 50/125 | Loss: 3.8889
